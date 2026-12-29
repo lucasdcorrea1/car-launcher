@@ -1,0 +1,8 @@
+build/
+keystore/
+screenshots/
+node_modules/
+*.jks
+*.keystore
+*.apk
+*.idsig

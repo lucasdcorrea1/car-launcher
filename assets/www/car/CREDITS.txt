@@ -1,0 +1,5 @@
+3D model: "Mitsubishi Lancer" by Savelliy 07 (https://sketchfab.com/savelliy07)
+Source: https://sketchfab.com/3d-models/mitsubishi-lancer-8d02638a33de4bbbb0b3be6b6d4e503e
+Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Changes: interior removed, mesh simplified, wheels replaced, side stripes and bumper mark added,
+materials and colours reassigned.

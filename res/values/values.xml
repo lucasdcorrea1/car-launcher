@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tela do carro</string>
+    <!-- Public GitHub repository with the releases. The APK of a release is always called Lancer.apk. -->
+    <string name="update_feed" translatable="false">https://api.github.com/repos/lucasdcorrea1/car-launcher/releases/latest</string>
+    <string name="update_downloads" translatable="false">https://github.com/lucasdcorrea1/car-launcher/releases/download/</string>
+    <color name="night">#05060F</color>
+    <style name="LauncherTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+        <item name="android:colorBackground">@color/night</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
